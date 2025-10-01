@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photon</title>
+ <style>
+      .pics{
+         display:flex;
+         flex-direction: row;
+         gap: 20px;
+         justify-content: center;
+         align-items: center;
+         padding-top: 5px;
+         padding-bottom: 5px;
+         color: black;
+      }
+
+      .grid{
+         display: grid;
+        grid-template-columns: 1fr 1fr 1fr ;
+        gap: 20px;
+      }
+
+      .con{
+            display:block;
+            flex-direction: gap;
+            display: grid;
+      }
+
+      .images{
+            height: 40vw;
+            width:100%;
+      }
+
+      .Ideas1{
+        display: block;
+        margin: 0;
+        font-style: calibri;
+        color:black;
+        font-size: 20px;
+      }
+
+      .thoughts{
+        padding-left: 10px;
+        padding-right: 10px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        border-radius: 10px;
+        margin: 20px;
+        color: black;
+        background-color: white;
+      }
+ </style>
+</head>
+<body>
+    <header class="pics">
+        <div>Home</div>
+        <div>Gallery</div>
+        <div>About</div>
+        <div>Services</div>
+        <div>Contact</div>
+        </header>
+        <div class="grid">
+              <div class="con">
+                 <img src="bailey-zindel-NRQV-hBF10M-unsplash.jpg" class="images">
+                  <div class="Ideas1">
+                    NATURE
+                    </div>
+                    <button class="thoughts">More Photos</button>
+              </div>
+
+              <div class="con">
+                 <img src="christopher-campbell-rDEOVtE7vOs-unsplash.jpg" class="images">
+                  <div class="Ideas1">
+                   POTRAIT
+                    </div>
+                    <button class="thoughts">More Photos</button>
+              </div>
+
+              <div class="con">
+                 <img src="rachel-mcdermott-0fN7Fxv1eWA-unsplash.jpg" class="images">
+                  <div class="Ideas1">
+                   PEOPLE
+                    </div>
+                    <button class="thoughts">More Photos</button>
+              </div>
+</body>
